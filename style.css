@@ -428,5 +428,11 @@ footer
         background-color: rgb(91, 33, 182);
     }
 
+
+    #p_h
+    {
+        width: 93%;
+    }
+
 }
 }
