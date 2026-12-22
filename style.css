@@ -2,6 +2,8 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    user-select: none;
+    -webkit-tab-highlight-color:transparent;
 }
 
 :root {
@@ -354,6 +356,11 @@ a {
 
 @media screen and (max-width:550px) {
 
+nav
+{
+    padding: 10px;
+}
+
   .hero-left
   {
     
@@ -400,6 +407,7 @@ a {
 footer
 {
         font-size: 14px;
+        padding: 10px;
 }
 
 #img
@@ -408,9 +416,17 @@ footer
 }
 
 
+.hero-left {
   .buttons:hover {
         border: solid 1px;
-        transform: none !important;
+        transform: none;
         
     }
+
+    .buttons:active {
+        transform: scale(0.90);
+        background-color: rgb(91, 33, 182);
+    }
+
+}
 }
