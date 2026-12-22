@@ -1,0 +1,404 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary_color: rgb(162, 96, 255);
+    --hero_color: rgb(233, 224, 255);
+    --hero_h_color: rgb(164, 135, 218);
+    --project-bg_color: rgb(196 163 255 / 78%);
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--primary_color);
+    border-bottom: solid 1px;
+
+    /* background-image: linear-gradient(to right , rgb(255, 171, 171),rgb(225, 203, 93)); */
+
+    font-family: "Nunito", sans-serif;
+
+
+}
+
+nav ul {
+    display: flex;
+    gap: 17px;
+
+
+}
+
+nav ul li {
+    list-style-type: none;
+}
+
+.logo {
+    font-family: "Playwrite AU QLD", cursive;
+    font-size: 1.8em;
+    font-weight: bolder;
+    padding: 3 px;
+    border-radius: 14px;
+}
+
+.nav_tabs {
+    cursor: pointer;
+    transform: all 0.04s ease;
+}
+
+.nav_tabs:hover {
+    font-weight: bolder;
+    transform: translateY(-3px);
+    background-color: rgb(144, 66, 253);
+    border-radius: 4px;
+
+
+}
+
+
+.hero {
+    background-color: var(--hero_color);
+
+    display: flex;
+
+
+}
+
+
+
+.hero-left {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 55vw;
+
+    #hi_message {
+
+
+        font-size: 1.2rem;
+
+    }
+
+    .L_padding {
+        font-weight: bolder;
+        padding: 3rem 0rem 0rem 2rem;
+    }
+
+
+
+    #content {
+        font-size: 2rem;
+
+    }
+
+    .hi_lighted_text {
+        color: var(--primary_color);
+
+    }
+
+    .para {
+        margin-top: 30px;
+        font-size: 0.5em;
+    }
+
+
+    #buttons_section {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        margin: 2rem 0rem;
+
+    }
+
+    .buttons {
+        padding: 1em 4em;
+        border-radius: 14px;
+        border: solid 1px;
+        background-color: var(--primary_color);
+        font-size: 0.9em;
+        font-weight: bolder;
+        color: white;
+        transition: all 0.4s ease;
+        cursor: pointer;
+
+    }
+
+    .buttons:hover {    
+        border: solid 1px;
+        transform: scale(1.08);
+        background-color: rgb(124, 58, 237);
+    }
+
+    .buttons:active {
+        transform: scale(0.95);
+        background-color: rgb(91, 33, 182);
+    }
+
+}
+
+.hero-right {
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    width: 45vw;
+
+
+    #img {
+        width: 23vw;
+        margin: 1rem 0px;
+        background: linear-gradient(to bottom, var(--project-bg_color), rgba(160, 60, 248, 0.911)) ;
+        border-top-left-radius: 15%;
+
+    }
+
+}
+
+
+
+
+/* Second :- Projrct section */
+
+#p_h
+{
+    display:flex;
+    justify-content: flex-start ;
+   width: 98%;
+   margin: 1rem auto;
+    justify-content: center;
+    background-color: var(--primary_color);
+    border: solid 1px;
+    border-radius: 14px;
+    padding: 5px;
+
+}
+.projects {
+    margin: 1rem auto;
+    padding: 30px;
+    border: 1px solid;
+    border-radius: 14px;
+    background: linear-gradient(to bottom, var(--project-bg_color), rgba(160, 60, 248, 0.527));
+    width: 98%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+
+
+
+
+
+}
+
+
+
+
+.project {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+
+.project_imgs {
+    border-radius: 14px;
+    width: 100%;
+    transition: all 0.4s ease;
+
+
+}
+
+.project_imgs:hover {
+
+    transform: translateY(-10px);
+}
+
+.p_info {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid;
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 10px;
+    transition: all 0.4s ease;
+
+
+}
+
+.p_info:hover {
+    transform: scale(1.08) translateY(-15px);
+
+    #line {
+        width: 105px;
+    }
+}
+
+.project_heading {
+
+    font-size: 1.4em;
+    text-align: left;
+    font-weight: bolder;
+
+}
+
+
+#line {
+    border: none;
+    height: 2px;
+    border-radius: 4px;
+    background: rgba(160, 60, 248, 0.911);
+    width: 0;
+    transition: all 0.4s ease;
+}
+
+#footer {
+    background-color: #b47ff1;
+
+    height: 10vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: px;
+    border-top: 1px solid;
+
+}
+
+#s_nav {
+    display: flex;
+    gap: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* Media queries */
+
+@media screen and (max-width:855px) {
+
+
+    nav {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+
+    .hero {
+        flex-direction: column-reverse;
+    }
+
+
+
+    .hero-left {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .L_padding {
+        margin: auto;
+    }
+
+    .hero-right {
+
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+    
+    }
+
+    #img {
+        width: 40% !important;
+        max-width: none;
+        
+    }
+
+
+    .buttons:hover {
+        border: solid 1px;
+        transform: none;
+        
+    }
+
+    .p_info:hover {
+    transform: scale(1.05) translateY(-8px);
+
+    #line {
+        width: 105px;
+    }
+}
+
+
+
+
+}
+
+
+
+
+@media screen and (max-width:550px) {
+
+  .hero-left
+  {
+    
+ #content {
+        font-size: 20px;
+    }
+
+     #hi_message {
+
+
+        font-size: 15px;
+
+
+    }
+
+    .para {
+        margin-top: 30px;
+        font-size: 15px;
+    }
+
+
+    .buttons
+    {
+        padding: 0.8em 2em;
+    }
+
+   
+    }
+
+     .p_info
+    {
+            font-size: 10px;
+            
+    }
+
+    .p_info:hover {
+   
+
+    #line {
+        width: 70px;
+    }
+}
+
+footer
+{
+        font-size: 14px;
+}
+}
